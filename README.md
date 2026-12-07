@@ -26,12 +26,13 @@ Recent Cybersecurity and Networks graduate from Glasgow Caledonian University se
 <div>
 <img src="https://img.shields.io/badge/-Wireshark-1679A7?&style=for-the-badge&logo=Wireshark&logoColor=white" />
 <img src="https://img.shields.io/badge/-Nmap-004170?&style=for-the-badge&logo=GNU-Bash&logoColor=white" />
-<img src="https://img.shields.io/badge/-Snort-F6A800?&style=for-the-badge&logo=snort&logoColor=white" />  
+<img src="https://img.shields.io/badge/-Snort-F6A800?&style=for-the-badge&logo=snort&logoColor=white" />    
 </div> 
 
 ### SIEM
 <div>
     <img src="https://img.shields.io/badge/-Splunk-000000?&style=for-the-badge&logo=Splunk&logoColor=white" />
+    <img src="https://img.shields.io/badge/-Wazuh-3AABE6?&style=for-the-badge&logo=Wazuh&logoColor=white" />  
 </div>
 
 ## Certifications 
