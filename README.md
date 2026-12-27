@@ -1,6 +1,6 @@
 # Hi, I am Zsolt
 
-Recent Cybersecurity and Networks graduate from Glasgow Caledonian University seeking to start my professional career in the IT sector, with a particular interest in cybersecurity or networking roles. I have built a strong foundation through academic study and hands-on experience using home labs and platforms such as TryHackMe and LetsDefend, gaining experience with a range of security tools and scenarios.
+Recent Cybersecurity and Networks graduate from Glasgow Caledonian University seeking to start my professional career in the IT sector, with a particular interest in IT Support, Cybersecurity or Networking roles. I have built a strong foundation through academic study and hands-on experience using home labs and platforms such as TryHackMe and LetsDefend, gaining experience with a range of security tools and scenarios. 
 
 ## Projects
 
